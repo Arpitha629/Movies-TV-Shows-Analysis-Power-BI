@@ -207,27 +207,7 @@ CSV Dataset (n_movies.csv)
 - Multi-platform content analysis
 - Sentiment analysis using audience reviews
 
----
 
-# 📷 Dashboard Screenshots
-
-## Content Performance Dashboard
-
-![Content Performance Dashboard](screenshots/Dashboard1_ContentPerformance.png)
-
----
-
-## Audience Popularity Dashboard
-
-![Audience Popularity Dashboard](screenshots/Dashboard2_AudiencePopularity.png)
-
----
-
-## Genre Strategy Dashboard
-
-![Genre Strategy Dashboard](screenshots/Dashboard3_GenreStrategy.png)
-
----
 
 # 📁 Repository Structure
 
@@ -292,10 +272,10 @@ data/n_movies.csv
 
 # 👩‍💻 Team Members
 
-- **Ullagaddi Arpitha**
 - **Sukanya R Patil**
 - **Renuka**
 - **Sanjitha S Varamballi**
+- **Ullagaddi Arpitha**
 
 ---
 
@@ -317,6 +297,3 @@ data/n_movies.csv
 
 We sincerely thank the **Department of Artificial Intelligence and Machine Learning, Dayananda Sagar College of Engineering (DSCE)** and our faculty members for their continuous guidance and support throughout the successful completion of this project.
 
----
-
-## ⭐ If you found this project useful, consider giving this repository a star!
